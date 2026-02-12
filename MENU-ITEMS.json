@@ -1,0 +1,89 @@
+{
+  "lastUpdated": "2023-11-15T10:30:00.000Z",
+  "items": [
+    {
+      "name": "Espresso",
+      "price": "1500",
+      "category": "Coffee",
+      "description": "Strong and rich single shot of espresso"
+    },
+    {
+      "name": "Cappuccino",
+      "price": "2000",
+      "category": "Coffee",
+      "description": "Espresso with steamed milk and a thick layer of foam"
+    },
+    {
+      "name": "Latte",
+      "price": "2200",
+      "category": "Coffee",
+      "description": "Smooth espresso with steamed milk and light foam"
+    },
+    {
+      "name": "Mocha",
+      "price": "2500",
+      "category": "Coffee",
+      "description": "Espresso with chocolate and steamed milk, topped with whipped cream"
+    },
+    {
+      "name": "Iced Coffee",
+      "price": "1800",
+      "category": "Drinks",
+      "description": "Chilled coffee served over ice, sweetened to taste"
+    },
+    {
+      "name": "Fresh Orange Juice",
+      "price": "1800",
+      "category": "Drinks",
+      "description": "Freshly squeezed orange juice"
+    },
+    {
+      "name": "Lemonade",
+      "price": "1500",
+      "category": "Drinks",
+      "description": "Refreshing homemade lemonade"
+    },
+    {
+      "name": "Mineral Water",
+      "price": "800",
+      "category": "Drinks",
+      "description": "Bottled mineral water"
+    },
+    {
+      "name": "Chocolate Croissant",
+      "price": "1200",
+      "category": "Snacks",
+      "description": "Flaky croissant filled with rich chocolate"
+    },
+    {
+      "name": "Club Sandwich",
+      "price": "3500",
+      "category": "Snacks",
+      "description": "Triple-decker sandwich with chicken, bacon, lettuce, and tomato"
+    },
+    {
+      "name": "French Fries",
+      "price": "2000",
+      "category": "Snacks",
+      "description": "Crispy golden fries served with ketchup"
+    },
+    {
+      "name": "Chocolate Cake",
+      "price": "2500",
+      "category": "Desserts",
+      "description": "Rich chocolate cake with chocolate frosting"
+    },
+    {
+      "name": "Cheesecake",
+      "price": "2800",
+      "category": "Desserts",
+      "description": "Creamy cheesecake with berry topping"
+    },
+    {
+      "name": "Tiramisu",
+      "price": "3000",
+      "category": "Desserts",
+      "description": "Classic Italian dessert with coffee-soaked ladyfingers"
+    }
+  ]
+}

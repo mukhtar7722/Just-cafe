@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Just Café - Admin Panel</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <span class="logo-text">Just Café</span>
+                </a>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="hours.html">Hours</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="admin-panel.html" class="active admin-link">Admin</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Admin Panel Content -->
+    <section class="admin-panel">
+        <div class="container">
+            <div class="admin-header">
+                <h1>Just Café Admin Panel</h1>
+                <p>Demo version - Changes are not persisted to server</p>
+            </div>
+            
+            <!-- Admin Tabs -->
+            <div class="admin-tabs">
+                <button class="admin-tab active" data-tab="menu-tab">Edit Menu</button>
+                <button class="admin-tab" data-tab="hours-tab">Edit Hours</button>
+            </div>
+            
+            <!-- Admin Content -->
+            <div class="admin-content" id="admin-content">
+                <!-- Menu Editor Tab -->
+                <div class="tab-content active" id="menu-tab">
+                    <h2>Edit Menu Items</h2>
+                    <p>Add, edit, or remove items from the menu. Changes will be reflected on the Menu page.</p>
+                    
+                    <div class="menu-items-list" id="menu-items-list">
+                        <!-- Menu items will be loaded here for editing -->
+                    </div>
+                    
+                    <button type="button" class="btn btn-secondary" id="add-menu-item">
+                        <i class="fas fa-plus"></i> Add New Menu Item
+                    </button>
+                    
+                    <button type="button" class="btn btn-primary btn-save" id="save-menu">
+                        <i class="fas fa-save"></i> Save Menu Changes
+                    </button>
+                    
+                    <div class="special-hours" style="margin-top: 30px;">
+                        <h3>Note</h3>
+                        <p>This is a demo admin panel. In a real implementation, changes would be saved to a database. For this demo, changes are only reflected in the current browser session.</p>
+                    </div>
+                </div>
+                
+                <!-- Hours Editor Tab -->
+                <div class="tab-content" id="hours-tab">
+                    <h2>Edit Opening Hours</h2>
+                    <p>Update the café's opening hours. Changes will be reflected on the Hours page.</p>
+                    
+                    <form id="hours-form">
+                        <!-- Hours form will be loaded here -->
+                    </form>
+                    
+                    <button type="button" class="btn btn-primary btn-save" id="save-hours">
+                        <i class="fas fa-save"></i> Save Hours Changes
+                    </button>
+                    
+                    <div class="special-hours" style="margin-top: 30px;">
+                        <h3>Note</h3>
+                        <p>This is a demo admin panel. In a real implementation, changes would be saved to a database. For this demo, changes are only reflected in the current browser session.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Back to Site -->
+            <div style="text-align: center; margin-top: 40px;">
+                <a href="index.html" class="btn btn-secondary">
+                    <i class="fas fa-arrow-left"></i> Back to Café Website
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>Just Café</h2>
+                    <p>Coffee & Casual Food Café</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="hours.html">Hours</a></li>
+                        <li><a href="about.html">About</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contact Us</h3>
+                    <p><i class="fas fa-phone"></i> +250 791 747 777</p>
+                    <p><i class="fas fa-envelope"></i> mukhtarrwantarindwa@gmail.com</p>
+                    <a href="https://wa.me/250791747777" target="_blank" class="whatsapp-footer">
+                        <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Just Café. All rights reserved. | Demo Website | Admin Panel</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

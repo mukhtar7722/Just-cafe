@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Just Café - Working Hours</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <span class="logo-text">Just Café</span>
+                </a>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="hours.html" class="active">Hours</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="admin-panel.html" class="admin-link">Admin</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hours Page Content -->
+    <section class="hours-page">
+        <div class="container">
+            <h1 class="section-title">Working Hours</h1>
+            <p class="section-subtitle">Our opening hours may vary during holidays and special events</p>
+            
+            <!-- Hours Container -->
+            <div class="hours-container" id="hours-container">
+                <!-- Hours will be loaded dynamically from JSON -->
+                <div class="loading">Loading hours...</div>
+            </div>
+            
+            <!-- Additional Info -->
+            <div class="special-hours" style="margin-top: 40px;">
+                <h3>Visit Us</h3>
+                <p>We're located in Kigali. You can find us easily using Google Maps or contact us on WhatsApp at +250791747777 for specific directions.</p>
+                <p>We accept <strong>dine-in and takeaway</strong> only. We do not offer delivery services.</p>
+                <a href="https://wa.me/250791747777" target="_blank" class="btn btn-whatsapp" style="margin-top: 15px;">
+                    <i class="fab fa-whatsapp"></i> Contact on WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>Just Café</h2>
+                    <p>Coffee & Casual Food Café</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="hours.html">Hours</a></li>
+                        <li><a href="about.html">About</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contact Us</h3>
+                    <p><i class="fas fa-phone"></i> +250 791 747 777</p>
+                    <p><i class="fas fa-envelope"></i> mukhtarrwantarindwa@gmail.com</p>
+                    <a href="https://wa.me/250791747777" target="_blank" class="whatsapp-footer">
+                        <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Just Café. All rights reserved. | Demo Website</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
